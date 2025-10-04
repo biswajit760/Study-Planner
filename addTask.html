@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudySmart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="study.css">
+</head>
+
+<body>
+  <div class="task">
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo"><i class="fa-solid fa-book"></i>Study Planner</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="addTask.html">Add Task</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="calendar.html">Calendar</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Add Task Page -->
+    <div class="container">
+
+
+
+      <div class="form-container">
+        <h2 style="color: #667eea; margin-bottom: 1.5rem;">➕ Add New Task</h2>
+        <form id="taskForm">
+          <div class="form-group">
+            <label for="taskTitle">Task Title</label>
+            <input type="text" id="taskTitle" required placeholder="e.g., Complete Math Assignment">
+          </div>
+          <div class="form-group">
+            <label for="taskSubject">Subject</label>
+            <input type="text" id="taskSubject" required placeholder="e.g., Mathematics">
+          </div>
+          <div class="form-group">
+            <label for="taskDescription">Description</label>
+            <textarea id="taskDescription" rows="3" placeholder="Add any additional details..."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="taskDate">Due Date</label>
+            <input type="date" id="taskDate" required>
+          </div>
+          <div class="form-group">
+            <label for="taskPriority">Priority</label>
+            <select id="taskPriority" required>
+              <option value="high">High</option>
+              <option value="medium" selected>Medium</option>
+              <option value="low">Low</option>
+            </select>
+          </div>
+          <button type="submit" class="submit-btn">Add Task</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.1/dist/dotlottie-wc.js" type="module"></script>
+  <script src="study.js"></script>
+</body>
+
+</html>
